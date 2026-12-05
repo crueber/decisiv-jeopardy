@@ -28,16 +28,12 @@ There are three screens, all served by the same page:
 | **Display window** | Everyone (screen-shared on the call) | The board, the clue, who buzzed, the answer reveal, and the scoreboard. |
 | **Player screen** | Each player, on their own device | A big buzzer, the clue text, their score, and Final wagers and responses. |
 
-<table>
-  <tr>
-    <td width="68%"><img src="docs/screenshots/host-answering.png" alt="Host console: Avery buzzed in, with the clue, the answer, Correct and Incorrect buttons, and the player list"></td>
-    <td><img src="docs/screenshots/player-buzz.png" alt="Player phone: the clue and a big gold BUZZ button"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Host console: the host sees the answer and judges with <kbd>Y</kbd> / <kbd>N</kbd></sub></td>
-    <td align="center"><sub>Player phone</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/screenshots/host-answering.png" alt="Host console: Avery buzzed in, with the clue, the answer, Correct and Incorrect buttons, and the player list" width="640">
+  <img src="docs/screenshots/player-buzz.png" alt="Player phone: the clue and a big gold BUZZ button" width="138">
+  <br>
+  <sub>The host console (the host sees the answer and judges with <kbd>Y</kbd> / <kbd>N</kbd>) and a player's phone</sub>
+</p>
 
 ## Quick start
 
@@ -77,18 +73,19 @@ Open the join link, enter a name, and wait for the host. Tap **BUZZ** (or press 
 - **Answers stay private.** Answers never leave the host's browser until the host reveals them.
 - **Buzz sound.** Click **Enable buzz sound** on the display window to beep when someone buzzes in.
 
-<table>
-  <tr>
-    <td width="33%"><img src="docs/screenshots/player-board.png" alt="Player phone showing who is picking and a mini board"></td>
-    <td width="33%"><img src="docs/screenshots/player-final.png" alt="Player phone entering a Final response"></td>
-    <td><img src="docs/screenshots/display-standings.png" alt="Display showing final standings with the winner's name"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Phone between clues</sub></td>
-    <td align="center"><sub>Final response</sub></td>
-    <td align="center"><sub>Final standings</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/screenshots/player-board.png" alt="Player phone showing who is picking and a mini board" width="200">
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/player-final.png" alt="Player phone entering a Final response" width="200">
+  <br>
+  <sub>A phone between clues, and entering a Final response</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/display-standings.png" alt="Display showing final standings with the winner's name">
+  <br>
+  <sub>Final standings on the shared display</sub>
+</p>
 
 ### Host keyboard shortcuts
 
