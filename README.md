@@ -150,9 +150,9 @@ It's one static page with no plugins, so it runs anywhere a current browser does
 | Gecko | Firefox |
 | WebKit | Safari, and every browser on iPhone and iPad |
 
-Any browser from roughly 2022 on works (Safari 15.4+, Chrome/Edge 108+, Firefox 101+).
+Use a current version of any of them. Safari needs to be 15.4 or newer, because that's where the display window's same-browser channel (`BroadcastChannel`) arrived.
 
-**What's been tested:** full automated games (join, buzz, Daily Double, host refresh, Final, remote display) in rooms that mix all three engines. Each engine took a turn as the host, and every pairing of two different engines connected. These runs used Playwright on macOS against the live GitHub Pages site. Safari-to-Safari couldn't be tested this way: Playwright's WebKit can't connect to another copy of itself on the same machine. That's a limit of the test tool, but give it a quick try on two real Apple devices before a big game. The same engines ship on Windows and Linux. What does vary by computer and network is connectivity; see below.
+**What's been tested:** full automated games (board editing, join, buzz, Daily Double, two rounds, host refresh, Final, remote display) in rooms that mix all three engines. Each engine took a turn as the host, and every pairing of two different engines connected. These runs used Playwright on macOS against the live GitHub Pages site. Safari-to-Safari couldn't be tested this way: Playwright's WebKit can't connect to another copy of itself on the same machine. That's a limit of the test tool, but give it a quick try on two real Apple devices before a big game. The same engines ship on Windows and Linux. What does vary by computer and network is connectivity; see below.
 
 ## Networking and troubleshooting
 
