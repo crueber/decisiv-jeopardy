@@ -29,8 +29,8 @@ There are three screens, all served by the same page:
 | **Player screen** | Each player, on their own device | A big buzzer, the clue text, their score, and Final wagers and responses. |
 
 <p align="center">
-  <img src="docs/screenshots/host-answering.png" alt="Host console: Avery buzzed in, with the clue, the answer, Correct and Incorrect buttons, and the player list" width="640">
-  <img src="docs/screenshots/player-buzz.png" alt="Player phone: the clue and a big gold BUZZ button" width="138">
+  <img src="docs/screenshots/host-answering.png" alt="Host console: Avery buzzed in, with the clue, the answer, Correct and Incorrect buttons, and the player list" width="600">
+  <img src="docs/screenshots/player-buzz.png" alt="Player phone: the clue and a big gold BUZZ button" width="175">
   <br>
   <sub>The host console (the host sees the answer and judges with <kbd>Y</kbd> / <kbd>N</kbd>) and a player's phone</sub>
 </p>
