@@ -73,7 +73,7 @@ button.cell.used { cursor: default; }
 .cell.dd-mark { box-shadow: inset 0 0 0 3px var(--coral); }
 
 /* host */
-.hostgrid { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) 340px; align-items: start; }
+.hostgrid { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) 370px; align-items: start; }
 @media (max-width: 900px) { .hostgrid { grid-template-columns: 1fr; } }
 .cluebox { background: var(--soft); border-left: 4px solid var(--gold); border-radius: 0 var(--radius) var(--radius) 0; padding: 16px 18px; margin: 12px 0; }
 .cluebox .q { font-size: 1.3rem; font-weight: 600; }
@@ -83,8 +83,8 @@ button.cell.used { cursor: default; }
 .prow.hot { border-color: var(--gold); }
 .prow .score { font-weight: 700; font-variant-numeric: tabular-nums; }
 .prow .score.neg { color: var(--neg); }
-.prow .tools { grid-column: 1 / -1; display: flex; gap: 6px; align-items: center; }
-.prow .tools input { width: 90px; padding: 4px 8px; }
+.prow .tools { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.prow .tools input { width: 72px; padding: 4px 8px; }
 .prow .links { white-space: nowrap; }
 kbd { color: var(--black); background: rgba(255,255,255,.75); border: 1px solid rgba(31,35,35,.35); border-bottom-width: 2px; border-radius: 5px; padding: 0 5px; font: 600 .75rem ui-monospace, Menlo, monospace; }
 
